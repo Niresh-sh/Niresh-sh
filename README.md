@@ -2,7 +2,7 @@
 <h3 align="center">A passionate full-stack developer from Nepal</h3>
 
 # 💫 About Me:
-Aspiring developer driven by curiosity and continuous learning  <br>Building projects to strengthen real-world coding skills  <br>Studying Computer Applications at Tribhuvan University, Kathmandu, Nepal  <br> Believer in consistency and learning by doing
+Aspiring developer driven by curiosity and continuous learning  <br>Building projects to strengthen real-world coding skills  <br>Computer Applications Graduate from Tribhuvan University  <br> Believer in consistency and learning by doing
 
 
 ## 🌐 Socials:
